@@ -1,108 +1,140 @@
-<!-- Cinematic project-first GitHub profile. Real screenshot and original event photograph; conceptual art is labeled. -->
-<p align="center"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="assets/film-premiere.svg" width="100%" alt="Intelligence. Made useful. Cinematic introduction featuring an actual document intelligence screenshot in an illustrative laptop."></a></p>
-
+<!-- Cinematic client and investor portfolio | Motion assets are original concept simulations, not field recordings. -->
+<p align="center"><img src="assets/developer-event.webp" width="74%" alt="Vamshi Krishna Macha at the Google for Developers podium"></p>
+<p align="center"><sub>Google for Developers · DevFest Hyderabad 2026 · Developer community event</sub></p>
 <h1 align="center">Vamshi Krishna Macha</h1>
-<h3 align="center">AI Engineer · Agentic Systems · Machine Learning · Data Engineering</h3>
-<p align="center">I translate complex business problems into intelligent, inspectable systems — from AI agents and automation to computer vision and data infrastructure.</p>
+<h3 align="center">AI Systems Engineer · Computer Vision · Agentic AI · Data Engineering</h3>
+<p align="center"><b>From the railway yard to the enterprise. Turning intelligence into practical systems.</b></p>
+<p align="center">Building and evaluating AI for transportation infrastructure, autonomous workflows, enterprise knowledge and data-driven decision-making.</p>
 <p align="center">
-<a href="mailto:vamshikrishnamacha1358@gmail.com?subject=AI%20engineering%20project%20inquiry"><img alt="Discuss a project" src="https://img.shields.io/badge/DISCUSS%20A%20PROJECT-0969da?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://vamshikrishnamacha.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-202124?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/"><img alt="LinkedIn" src="https://img.shields.io/badge/CONNECT-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:vamshikrishnamacha1358@gmail.com?subject=AI%20project%20inquiry"><img alt="Discuss a project" src="https://img.shields.io/badge/DISCUSS%20A%20PROJECT-0969da?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://wa.me/917993610145"><img alt="WhatsApp" src="https://img.shields.io/badge/WHATSAPP-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://vamshikrishnamacha.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-18181b?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
-<p align="center"><a href="#engineering-in-motion">Watch the work</a> · <a href="#selected-work">Project gallery</a> · <a href="#how-i-can-help">Work with me</a> · <a href="#engineering-practice">Capabilities</a> · <a href="PROFILE-DETAILS.md">Full portfolio</a></p>
+<p align="center"><b>+91 79936 10145</b> · <a href="mailto:vamshikrishnamacha1358@gmail.com">vamshikrishnamacha1358@gmail.com</a> · <a href="mailto:vamshikrishna.42025@gmail.com">vamshikrishna.42025@gmail.com</a></p>
+<p align="center"><a href="#01--wagon-vision">Railway AI</a> · <a href="#02--roadvision-ai">Road AI</a> · <a href="#engineering-evidence">Results</a> · <a href="#build-with-me">Partnerships</a> · <a href="PROFILE-DETAILS.md">Full portfolio</a></p>
 
-## Engineering in motion
+<p align="center"><img src="assets/intelligence-motion.svg" width="100%" alt="Animated conceptual system architecture across agentic AI, vision, retrieval, data and automation"></p>
 
-<h3 align="center">01 / See the world through machine vision.</h3>
-<p align="center">Road infrastructure inspection, task-specific YOLO detection and reviewable outputs.</p>
-<p align="center"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/road-safety-ai/main/docs/demos/road-inspection-concept.gif" width="100%" alt="Looping conceptual road inspection demonstration"></a></p>
-<p align="center"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai/blob/main/assets/videos/hero.mp4"><b>▶ Open the project video</b></a> · <a href="https://github.com/VamshiKrishnaMacha/road-safety-ai">Inspect the code &amp; architecture →</a></p>
-<p align="center"><sub>Concept animation; the linked MP4 is an existing project media file.</sub></p>
+## Intelligence in motion
 
-<h3 align="center">02 / Make knowledge accessible.</h3>
-<p align="center">Retrieval-augmented generation with observable LLM execution.</p>
-<table width="100%"><tr><td width="50%"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/screenshots/RAG_PDF_ChatBot.png" width="100%" alt="Existing Gradio chatbot screenshot"></a><b>Document intelligence interface</b></td><td width="50%"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/screenshots/Tracing.png" width="100%" alt="Existing LangSmith trace screenshot"></a><b>LLM execution tracing</b></td></tr></table>
-<p align="center"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot">Explore the RAG implementation →</a> · Existing repository screenshots</p>
+### 01 / Wagon Vision
 
-<h3 align="center">03 / Automate with control.</h3>
-<p align="center">A client-facing workflow automation prototype, built around review, approval and auditability.</p>
-<p align="center"><a href="https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation/main/docs/dashboard.svg" width="100%" alt="Illustrative ApplyFlow product dashboard with synthetic demo records"></a></p>
-<p align="center"><a href="https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation">Explore ApplyFlow →</a> · Illustrative product dashboard; not a customer screenshot.</p>
+<h2 align="center">See what traditional inspection can miss.</h2>
+<p align="center"><b>Railway infrastructure · Industrial computer vision · North Western Railway project experience</b></p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/portfolio/components/exhibition/WagonScene.tsx"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/main/images/optimized/wagon-vision.webp" width="100%" alt="Existing Wagon Vision portfolio exhibit, illustrative visualization"></a></p>
+<p align="center"><img src="assets/wagon-overhead-motion.gif" width="100%" alt="Looping overhead simulation of moving freight wagons, door and gravel region detection overlays and ballast inspection"></p>
+<p align="center"><sub>Original animated concept: moving freight wagons, overhead camera viewpoint, door and gravel/ballast regions. Illustrative annotations, not actual field footage or model predictions.</sub></p>
 
-<h3 align="center">The person behind the systems.</h3>
-<p align="center"><img src="assets/developer-event.webp" width="75%" alt="Vamshi Krishna Macha at a developer event podium"></p>
-<p align="center"><b>Technology with a business purpose.</b></p>
-<p align="center">My background in business analytics and ongoing MSc Financial Engineering complements my work in AI evaluation, machine learning, computer vision and data systems.</p>
-<p align="center"><a href="https://vamshikrishnamacha.github.io/#experience">Professional background →</a></p>
+At AiSPRY, I contributed to a computer vision platform for North Western Railway, working on distributed YOLO inference, backend integration and asynchronous orchestration for wagon damage detection. The visual above demonstrates the inspection concept; door and gravel labels are illustrative, not independently verified deployed model classes.
 
-## Selected work
+**Architecture:** Camera capture → asynchronous inference → candidate regions → human review.
 
-**Explore the systems. Understand the mechanisms. Inspect the source.**
+**Stack:** YOLO · React · Flask · Docker · Redis · MongoDB.
+
+**Business opportunity:** repeatable inspection evidence, review prioritization and integration into industrial operations. Pilot KPIs would include detection recall, false alarms, latency and review time.
+
+[Read the Wagon case-study source](https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/portfolio/data/exhibition.ts) · [Explore the interactive 3D exhibit source](https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/portfolio/components/exhibition/WagonScene.tsx) · [Portfolio website](https://vamshikrishnamacha.github.io)
+
+### 02 / RoadVision AI
+
+<h2 align="center">Every road tells a story.</h2>
+<p align="center"><b>Computer vision for road markings, cracks and potholes</b></p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/main/images/optimized/roadvision.webp" width="100%" alt="Existing RoadVision portfolio illustration"></a></p>
+<p align="center"><img src="assets/road-vehicle-motion.gif" width="100%" alt="Looping overhead road simulation with moving vehicles, potholes, lane markings and detection overlays"></p>
+<p align="center"><sub>Original concept animation; illustrative detection boxes. No live predictions or operational measurements.</sub></p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/road-safety-ai/main/docs/demos/road-inspection-concept.gif" width="100%" alt="Existing road inspection concept animation"></a></p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai/blob/main/assets/videos/hero.mp4"><b>▶ Open existing project video</b></a> · <a href="https://github.com/VamshiKrishnaMacha/road-safety-ai">Explore implementation</a> · <a href="https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO">Research comparison</a></p>
+
+YOLOv8/YOLOv11 detection, Streamlit inference interface and Docker-based runtime configuration. The public research repository compares detectors on road-marking and road-damage datasets.
+
+## Engineering evidence
+
+<table width="100%"><tr>
+<td width="25%" align="center"><h2>0.88</h2><b>YOLOv11 mAP@50</b><br>CeyMo road markings</td>
+<td width="25%" align="center"><h2>0.78</h2><b>YOLOv11 mAP@50</b><br>RDD2022 road damage</td>
+<td width="25%" align="center"><h2>248</h2><b>Passing tests</b><br>RegressionNet challenge</td>
+<td width="25%" align="center"><h2>₹2.56L</h2><b>Innovation grant</b><br>i-Hub Gujarat</td>
+</tr></table>
+
+### RoadVision model comparison — repository-reported
+
+| Model | Dataset | mAP@50 | mAP@50–95 | Precision | Recall | F1 | Latency |
+|---|---|---:|---:|---:|---:|---:|---:|
+| YOLOv8 | CeyMo | 0.85 | 0.62 | 0.87 | 0.83 | 0.85 | 10.2 ms |
+| YOLOv11 | CeyMo | **0.88** | **0.68** | **0.89** | **0.86** | **0.87** | 9.6 ms |
+| YOLOv8 | RDD2022 | 0.72 | 0.48 | 0.75 | 0.69 | 0.72 | 12.4 ms |
+| YOLOv11 | RDD2022 | **0.78** | **0.55** | **0.81** | **0.74** | **0.77** | 11.8 ms |
+
+[Evaluation source](https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO#experimental-evaluation). Historical repository-reported results, not independently rerun; mAP is not classification accuracy. Hardware and split-specific evaluation is required before deployment. Earlier training figures differ and are not combined with this comparison. No verified Wagon performance metrics are public.
+
+### Beyond computer vision
+
+| Evidence | Reported result | Context |
+|---|---|---|
+| RegressionNet | 61.1% baseline → 100% final pooled regression detection; 248 tests, 36/36 regression cases | [Portfolio-reported challenge results](https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/portfolio/data/evidence.ts), not independently reproduced |
+| AI benchmark engineering | Approx. 10⁻¹² NRMSE on reference validation | [Portfolio-reported reference validation](https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/portfolio/data/evidence.ts); not general LLM accuracy |
+| i-Hub Innovation Challenge | ₹2,56,000 grant | [Portfolio-reported award](https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/portfolio/data/exhibition.ts) for low-cost drip irrigation concept |
+| Agentic AI Lab | Five educational projects; 25 offline tests reported | [Project README](https://github.com/VamshiKrishnaMacha/agentic-ai-trending-projects-2026); live integrations unverified |
+
+## Products & research
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/agentic-ai-trending-projects-2026"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/agentic-ai-trending-projects-2026/main/assets/cover.svg" width="100%" alt="Agentic AI project collection architecture illustration"></a><h3>Agentic AI Engineering Lab</h3><p>Five reference implementations spanning agent evaluation, evidence-grounded research, MCP tool discovery, durable approvals and policy enforcement.</p><p><b>Scope:</b> offline educational prototypes; optional live integrations.</p><a href="https://github.com/VamshiKrishnaMacha/agentic-ai-trending-projects-2026">Explore five projects →</a></td>
-<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation/main/docs/hero.svg" width="100%" alt="ApplyFlow conceptual product interface"></a><h3>ApplyFlow · Workflow Automation</h3><p>Gmail ingestion, eligibility matching, application drafts, human approval and a local audit ledger.</p><p><b>Scope:</b> local-first client demo prototype; synthetic default mode.</p><a href="https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation">Explore product &amp; setup →</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/road-safety-ai/main/docs/demos/road-inspection-concept.gif" width="100%" alt="Animated conceptual road inspection workflow"></a><h3>Road Safety Intelligence</h3><p>YOLO-based road marking and surface damage detection; interactive inference, Docker and MLflow context.</p><p><b>Scope:</b> public research and inference implementation.</p><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai">Explore source &amp; demos →</a></td>
-<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/screenshots/RAG_PDF_ChatBot.png" width="100%" alt="Existing Gradio PDF chatbot interface screenshot"></a><h3>Document Intelligence · RAG</h3><p>PDF parsing, MiniLM embeddings, Chroma retrieval, LLM generation and LangSmith tracing.</p><p><b>Scope:</b> notebook implementation; existing interface screenshot.</p><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot">Explore notebook &amp; tracing →</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/genai-pyspark-pipeline/main/docs/engineering-blueprint.svg" width="100%" alt="Spark analytics pipeline architecture illustration"></a><h3>PySpark Analytics Pipeline</h3><p>Synthetic commerce data, Parquet, relational joins, aggregations and window operations.</p><p><b>Scope:</b> local engineering demonstration.</p><a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline">Explore data platform →</a></td>
-<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/portfolio-2026/main/MSc-Financial-Engineering/financial-econometrics-volatility/assets/cinematic-storyboard.svg" width="100%" alt="Conceptual quantitative financial research diagram"></a><h3>Quantitative Research</h3><p>Financial econometrics, GARCH volatility, Bayesian inference and Kalman filtering.</p><p><b>Scope:</b> independent academic adaptations; not investment performance.</p><a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering">Explore research →</a></td>
-</tr>
-</table>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/agentic-ai-trending-projects-2026"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/agentic-ai-trending-projects-2026/main/assets/cover.svg" width="100%" alt="Agentic AI collection illustration"></a><h3>Agentic AI Engineering Lab</h3><p>Evaluation, grounded research, MCP, approval workflows and tool policies. Five educational reference implementations.</p><a href="https://github.com/VamshiKrishnaMacha/agentic-ai-trending-projects-2026">Explore source →</a></td>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation/main/docs/dashboard.svg" width="100%" alt="Illustrative ApplyFlow dashboard"></a><h3>ApplyFlow · Automation</h3><p>Inbox ingestion, role matching, drafts, approvals and audit controls. Local-first prototype with synthetic default mode.</p><a href="https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation">Explore product →</a></td>
+</tr><tr>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/screenshots/RAG_PDF_ChatBot.png" width="100%" alt="Existing RAG application screenshot"></a><h3>Enterprise Document Intelligence</h3><p>Retrieval-augmented generation, embeddings, Chroma, LangSmith tracing and Gradio.</p><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot">Explore implementation →</a></td>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/genai-pyspark-pipeline/main/docs/engineering-blueprint.svg" width="100%" alt="Data engineering architecture illustration"></a><h3>Data Engineering</h3><p>Synthetic commerce analytics, Spark, Parquet, transformations and window functions.</p><a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline">Explore pipeline →</a></td>
+</tr><tr>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/portfolio-2026/main/MSc-Financial-Engineering/financial-econometrics-volatility/assets/cinematic-storyboard.svg" width="100%" alt="Financial engineering research illustration"></a><h3>Quantitative Research</h3><p>GARCH, Bayesian inference, Kalman filtering and independent academic adaptations.</p><a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering">Explore research →</a></td>
+<td width="50%" valign="top"><h3>Streaming Data Systems</h3><p>Synthetic hospital event generation, Kafka-compatible Azure Event Hubs and data-quality scenarios. Producer prototype.</p><a href="https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics">Explore implementation →</a><h3>AI Evaluation & Software Quality</h3><p>Deterministic verifiers, adversarial checks, task scoring, regression testing and reproducibility.</p><a href="https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/portfolio/data/evidence.ts">Reported evaluation evidence →</a></td>
+</tr></table>
 
-<p align="center"><a href="https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics">Healthcare event streaming prototype →</a> · <a href="https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO">Vision research comparison →</a> · <a href="PROFILE-DETAILS.md">All project case studies →</a></p>
+## Build with me
 
-The animated lighting, device composition and architectural illustrations are conceptual, not live executions. Existing screenshots are labeled separately. Project scopes, assumptions and limitations are documented in the respective repositories.
+<h2 align="center">Let's turn a business challenge into an intelligent product.</h2>
 
-## How I can help
+**For investors and founders:** I am interested in building practical AI products around infrastructure inspection, enterprise document intelligence, agent reliability and workflow automation. I bring a business analytics background, AI engineering experience, an innovation grant and a growing portfolio of inspectable implementations. I welcome conversations about pilot opportunities, technical partnerships and early-stage product development. No funding, customer traction or company valuation is claimed.
 
-| Your business challenge | Potential solution | Evaluation priorities |
+**For clients and enterprise leaders:** Start with a clearly defined operational problem. We can discuss feasibility, a proof of concept, measurable success criteria and an integration plan.
+
+**For developers and engineering leaders:** Explore my public implementations, architecture, testing practices and research. I welcome technical collaboration, open-source contributions and engineering opportunities.
+
+| Opportunity | Potential solution | Success criteria to agree before a pilot |
 |---|---|---|
-| Repetitive manual workflows | Agent-assisted automation with approval and audit controls | Cycle time, duplicate prevention, error handling |
-| Internal knowledge locked in documents | Search and retrieval-augmented Q&amp;A | Retrieval recall, faithfulness, latency |
-| Manual visual inspection | Computer vision proof of concept | Precision, recall, false negatives, inference latency |
-| Fragmented data and reporting | Python / Spark transformation and analytics | Data quality, runtime, repeatability |
-| Unreliable AI responses or actions | Evaluation harnesses, verifiers and tool policies | Task success, policy compliance, failure modes |
+| Industrial and transportation inspection | Vision-assisted defect detection | Recall, false alarms, latency, review time |
+| Enterprise information access | Retrieval-grounded knowledge assistant | Retrieval recall, groundedness, response latency |
+| Business process automation | Human-approved tool workflows | Time saved, error rate, duplicate prevention |
+| AI quality and safety | Evaluation harnesses and policy verifiers | Task success, policy compliance, reproducibility |
+| Analytics and decision support | Data pipelines and quantitative models | Data quality, runtime, calibration |
 
-Open to project discussions, prototype development, technical collaborations and engineering roles. These are proposed service areas, not claims of measured client outcomes.
+## The person behind the engineering
 
-<p align="center"><a href="mailto:vamshikrishnamacha1358@gmail.com?subject=AI%20engineering%20project%20inquiry"><img src="https://img.shields.io/badge/LET%27S%20DISCUSS%20YOUR%20PROJECT-0969da?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact for AI engineering projects"></a></p>
+My approach combines engineering, research and business understanding. I care about building useful systems, measuring what works and explaining decisions clearly to both technical and non-technical stakeholders.
 
-## Engineering practice
+- Professional portfolio experience in AI evaluation, computer vision for railway and road infrastructure, and data systems.
+- MSc Financial Engineering — WorldQuant University (in progress).
+- MBA Business Analytics and BBA — Parul University.
+- Selected credentials: Oracle Cloud Infrastructure Generative AI Professional, Data Science Professional, Google Gemini Certified University Student.
+- i-Hub Gujarat innovation grant for a low-cost drip irrigation concept.
 
-<p align="center"><img src="assets/system-field-guide.svg" width="100%" alt="Conceptual animated document intelligence, vision and Spark system workflows"></p>
+[Professional history and credential context](PROFILE-DETAILS.md) · [Full technical project directory](docs/TECHNICAL-PROJECT-DIRECTORY.md)
 
-**Discover → Design → Implement → Evaluate → Communicate.**
+## Technical capabilities
 
-I prioritize a clear objective, appropriate architecture, reproducible execution and transparent evaluation. My professional portfolio describes AI benchmark task design, verifier logic and multi-agent evaluation, and railway computer vision work (Wagon). Confidential implementation and unverified operational metrics are not published.
-
-| Capability | Tools and methods |
+| Area | Tools and techniques |
 |---|---|
-| Agentic AI &amp; evaluation | Agent orchestration, MCP, deterministic verifiers, Pass@K, policy controls |
-| Generative AI | RAG, LangChain, Chroma, embeddings, Groq, LangSmith |
-| ML &amp; vision | Python, PyTorch, TensorFlow, scikit-learn, YOLOv8/v11, OpenCV |
-| Data engineering | SQL, PySpark, Parquet, Kafka, Azure Event Hubs |
-| Application &amp; ML systems | Docker, Streamlit, Gradio, MLflow, Node.js, Gmail API |
-| Quantitative methods | NumPy, pandas, SciPy, statsmodels, GARCH, MCMC, Kalman filtering |
-
-## Research &amp; background
-
-- **MSc Financial Engineering** — WorldQuant University, in progress
-- **MBA Business Analytics** — Parul University
-- **BBA** — Parul University
-- Selected credentials listed in my professional portfolio: Oracle Cloud Infrastructure Generative AI Professional, Data Science Professional and Google Gemini Certified University Student.
-
-[Research collection](https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering) · [Professional portfolio](https://vamshikrishnamacha.github.io) · [Detailed credentials and project history](PROFILE-DETAILS.md)
-
-## Explore more
-
-[Full visual engineering profile](PROFILE-DETAILS.md) · [Technical project directory](docs/TECHNICAL-PROJECT-DIRECTORY.md) · [Interactive gallery source](https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/case-studies/index.html) · [All repositories](https://github.com/VamshiKrishnaMacha?tab=repositories)
+| AI systems | Agent orchestration, MCP, deterministic verifiers, Pass@K, evaluation |
+| Computer vision | YOLO, OpenCV, PyTorch, TensorFlow, object detection |
+| LLM engineering | RAG, LangChain, Chroma, embeddings, Groq, LangSmith |
+| Data and infrastructure | Python, SQL, Spark, Parquet, Kafka, Docker, Redis, MongoDB |
+| Applications | React, Flask, Streamlit, Gradio, Node.js |
+| Quantitative modelling | SciPy, statsmodels, GARCH, Bayesian methods, Kalman filtering |
 
 ---
 
-<p align="center"><strong>Build what matters. Measure what works. Make it understandable.</strong></p>
-<p align="center"><a href="mailto:vamshikrishnamacha1358@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/">LinkedIn</a> · <a href="https://vamshikrishnamacha.github.io">Portfolio</a></p>
+<h2 align="center">Build what matters. Measure what works.</h2>
+<p align="center"><b>Client projects · Research collaborations · Investment conversations · Engineering opportunities</b></p>
+<p align="center"><a href="https://wa.me/917993610145">WhatsApp / Call: +91 79936 10145</a><br><a href="mailto:vamshikrishnamacha1358@gmail.com">vamshikrishnamacha1358@gmail.com</a><br><a href="mailto:vamshikrishna.42025@gmail.com">vamshikrishna.42025@gmail.com</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/">LinkedIn</a> · <a href="https://vamshikrishnamacha.github.io">Portfolio</a> · <a href="https://github.com/VamshiKrishnaMacha/VamshiKrishnaMacha?tab=repositories">All repositories</a></p>
