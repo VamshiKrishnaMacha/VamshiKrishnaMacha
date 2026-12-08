@@ -1,476 +1,221 @@
-<!-- ============================================================ -->
-<!--  SENIOR AI ENGINEER — VAMSHI KRISHNA MACHA                  -->
-<!--  Production AI Systems · Computer Vision · RAG · LLMOps     -->
-<!-- ============================================================ -->
+<!-- Vamshi Krishna Macha | source-linked engineering portfolio -->
+<h1 align="center">Vamshi Krishna Macha</h1>
+
+<p align="center"><img src="assets/cinematic-hero.svg" alt="AI engineering and quantitative research — original animated isometric systems illustration" width="100%"></p>
+
+<p align="center"><b>AI Engineer · Machine Learning Systems · Data Engineering · Financial Engineering</b></p>
 
 <p align="center">
-  <img src="e16d7480-116a-11ee-ae7f-9b70a12950e7.gif"
-       alt="AI Engineering Workstation"
-       width="78%"
-       style="border-radius: 10px;" />
+  <a href="https://vamshikrishnamacha.github.io"><img alt="LIVE PORTFOLIO" src="https://img.shields.io/badge/LIVE%20PORTFOLIO-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:vamshikrishnamacha1358@gmail.com"><img alt="EMAIL" src="https://img.shields.io/badge/EMAIL-334155?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.kaggle.com/vamshikrishnamacha"><img alt="KAGGLE" src="https://img.shields.io/badge/KAGGLE-087ca7?style=for-the-badge&logo=kaggle&logoColor=white"></a>
 </p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=90&section=header&animation=fadeIn" />
+  <a href="docs/TECHNICAL-PROJECT-DIRECTORY.md"><img alt="PROJECT DIRECTORY" src="https://img.shields.io/badge/PROJECT%20DIRECTORY-1e3a5f?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering"><img alt="RESEARCH PORTFOLIO" src="https://img.shields.io/badge/RESEARCH%20PORTFOLIO-315ca8?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/VamshiKrishnaMacha/?tab=repositories"><img alt="ALL REPOSITORIES" src="https://img.shields.io/badge/ALL%20REPOSITORIES-26374a?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=860&lines=AI+Engineer+%7C+Computer+Vision+Specialist;RAG+Architect+%7C+LLMOps+Engineer;Agentic+AI+%7C+Generative+AI+Developer;YOLOv8+%7C+YOLOv11+%7C+LangChain+%7C+Groq" alt="Role Typing" />
-</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-AI%20Engineering-00F0FF?style=flat-square&logo=checkmarx&logoColor=black" />
-  <img src="https://img.shields.io/badge/Speciality-Computer%20Vision-FF00A0?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Domain-RAG%20%2B%20LLMOps-00F0FF?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Stack-Agentic%20AI%20%7C%20GenAI-FF00A0?style=flat-square&logo=pytorch&logoColor=white" />
-</p>
-
-<p align="center">
-  <a href="mailto:vamshikrishnamacha1358@gmail.com">
-    <img src="https://img.shields.io/badge/vamshikrishnamacha1358%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.kaggle.com/vamshikrishnamacha">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/VamshiKrishnaMacha">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  📱 <b>+91 79936 10145</b> &nbsp;·&nbsp; 📍 <b>Hyderabad, India</b> &nbsp;·&nbsp; 🌐 <b>Remote · Hybrid · Open to Relocation</b>
-</p>
+<p align="center"><a href="#flagship-engineering-projects">Flagship projects</a> · <a href="#systems-field-guide">Architecture</a> · <a href="#research-laboratory">Research</a> · <a href="#engineering-toolkit">Toolkit</a> · <a href="#experience-and-education">Experience</a> · <a href="#technical-project-index">Project index</a></p>
 
 ---
 
-## Engineering project atlas
+## Engineering in practice
 
-<p align="center"><img src="assets/technical-project-atlas.svg" alt="Six engineering project domains and implementation evidence" width="100%"></p>
+I work at the intersection of applied machine learning, AI evaluation, computer vision, data infrastructure and quantitative analysis. My portfolio emphasizes **inspectable implementations, reproducible experiments, interpretable diagnostics and explicit engineering trade-offs** rather than isolated model demonstrations.
 
-<p align="center"><a href="docs/TECHNICAL-PROJECT-DIRECTORY.md"><img src="https://img.shields.io/badge/TECHNICAL%20PROJECT-DIRECTORY-0f766e?style=for-the-badge" alt="Technical project directory"></a> <a href="https://vamshikrishnamacha.github.io"><img src="https://img.shields.io/badge/LIVE-PORTFOLIO-2563eb?style=for-the-badge" alt="Live portfolio"></a></p>
-
-| Engineering discipline | Source-linked portfolio |
+| Engineering focus | What to inspect |
 |---|---|
-| **AI SYSTEMS** — Vector retrieval · LangSmith | [![Retrieval-augmented generation](https://img.shields.io/badge/Retrieval-augmented%20generation-2dd4bf?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot) |
-| **COMPUTER VISION** — YOLO · OpenCV · Streamlit | [![Object detection & localization](https://img.shields.io/badge/Object%20detection%20%26%20localization-a78bfa?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/road-safety-ai) |
-| **DATA ENGINEERING** — Spark DataFrames · Parquet | [![Distributed analytics](https://img.shields.io/badge/Distributed%20analytics-fb923c?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline) |
-| **STREAMING SYSTEMS** — Kafka · Azure Event Hubs | [![Synthetic healthcare events](https://img.shields.io/badge/Synthetic%20healthcare%20events-38bdf8?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics) |
-| **QUANTITATIVE FINANCE** — GARCH · MCMC · Kalman | [![Financial econometrics](https://img.shields.io/badge/Financial%20econometrics-60a5fa?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering) |
-| **APPLIED MACHINE LEARNING** — Cross-validation · Top-k ranking | [![Classification & recommendation](https://img.shields.io/badge/Classification%20%26%20recommendation-4ade80?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/iris-flower-classification) |
+| **AI evaluation & agentic systems** | Benchmark task design, adversarial verifier concepts, multi-agent evaluation and reproducible execution environments; see professional portfolio for work context. |
+| **Computer vision & perception** | YOLO checkpoint-based inference, road-marking and damage detection, model evaluation, containerized interfaces. |
+| **LLM engineering** | PDF ingestion, semantic retrieval, vector indexing, source-aware question answering and LangSmith tracing. |
+| **Data engineering** | Synthetic data pipelines, Apache Spark transformations, Parquet storage, event schemas and Kafka-compatible producers. |
+| **Quantitative research** | Conditional volatility, Bayesian inference, Monte Carlo diagnostics and state-space modelling through MSc Financial Engineering studies. |
 
-### Technical evidence for engineering roles
+## Flagship engineering projects
 
-| Role alignment | Demonstrated project methods |
-|---|---|
-| AI / ML engineering | Retrieval-augmented generation, semantic vector search, model inference, computer vision, classification, model selection, cross-validation |
-| LLMOps / MLOps | LangSmith tracing, retrieval orchestration, checkpoint-based inference, MLflow tracking configuration, Docker containerization |
-| Data engineering | PySpark DataFrame transformations, Parquet storage, joins, window operations, synthetic data, Kafka-compatible event producer |
-| Quantitative research | Financial time-series econometrics, volatility modelling, Bayesian MCMC, Kalman recursion, posterior uncertainty |
+### 01 / Wagon — railway visual inspection
 
-**[Browse the full technical project directory →](docs/TECHNICAL-PROJECT-DIRECTORY.md)** for implementation details, project limitations, interview discussion prompts and suggested repository topics. Historical performance claims are not newly validated by this documentation update.
+A computer vision initiative for railway inspection, described in my professional portfolio in connection with North Western Railway. The portfolio describes YOLO-based visual inspection, React and Flask interfaces, and engineering work around inference workflows. The railway work is presented as professional context; its private source code and operational metrics are not included or independently verified here.
 
----
+<a href="https://vamshikrishnamacha.github.io/#flagship"><img alt="WAGON CASE STUDY" src="https://img.shields.io/badge/WAGON%20CASE%20STUDY-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 
-## Project collections
+### 02 / Road Safety Intelligence Platform
 
-<p align="center"><img src="assets/project-collections.svg" alt="Four engineering and research project domains" width="100%"></p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai"><img width="100%" alt="Road infrastructure" src="https://raw.githubusercontent.com/VamshiKrishnaMacha/road-safety-ai/main/docs/research-system-atlas.svg"></a></p>
 
-| Domain | Explore repositories |
-|---|---|
-| AI & LLMOps | [![RAG PDF Chatbot](https://img.shields.io/badge/RAG%20PDF%20Chatbot-0f766e?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot) |
-| Computer vision | [![Road Safety AI](https://img.shields.io/badge/Road%20Safety%20AI-7c3aed?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/road-safety-ai) [![Road Infrastructure YOLO](https://img.shields.io/badge/Road%20Infrastructure%20YOLO-7c3aed?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO) [![CNN Notebook](https://img.shields.io/badge/CNN%20Notebook-7c3aed?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/Face-Image-Classification-with-CNNs) |
-| Data engineering | [![PySpark Pipeline](https://img.shields.io/badge/PySpark%20Pipeline-b45309?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline) [![Patient Flow Simulator](https://img.shields.io/badge/Patient%20Flow%20Simulator-b45309?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics) |
-| Financial engineering | [![MSc Research Portfolio](https://img.shields.io/badge/MSc%20Research%20Portfolio-2563eb?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering) |
-| Applied data science | [Iris classification](https://github.com/VamshiKrishnaMacha/iris-flower-classification) · [Movie recommender](https://github.com/VamshiKrishnaMacha/Movie_Recommender_System) · [Oasis internship](https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship) · [YBI internship](https://github.com/VamshiKrishnaMacha/Hand_Written_Digit_Prediction_Classification_Analysis) · [Cognifyz internship](https://github.com/VamshiKrishnaMacha/DSIntern_RestaurantAnalysis_CognifyzTech) |
+**Problem:** automate visual inspection of road markings and surface damage.  
+**Design:** task-specific YOLO model routing, annotated detection outputs, Streamlit interface and Docker-based runtime configuration.  
+**Engineering topics:** object detection, confidence thresholding, non-maximum suppression, localization metrics, dataset shift, MLflow experiment tracking.
 
-[![Visit portfolio site](https://img.shields.io/badge/VISIT-LIVE%20PORTFOLIO-0f766e?style=for-the-badge)](https://vamshikrishnamacha.github.io) [![All repositories](https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-334155?style=for-the-badge)](https://github.com/VamshiKrishnaMacha?tab=repositories)
-
----
-
-## `whoami`
-
-```diff
-@@ AI Engineer building production-grade, observable, and grounded AI systems @@
-
-+ Architecting agentic AI workflows — LangChain · Groq LLMs · ChromaDB · MCP protocol
-+ End-to-end RAG pipelines — BGE embeddings, vector search, semantic retrieval at scale
-+ Computer Vision at production fidelity — YOLOv8, YOLOv11, YOLOv8-RDD, OpenCV
-+ LLMOps observability — LangSmith tracing, prompt inspection, latency profiling
-+ Multi-environment deployment — Docker containerization, GPU-accelerated inference
-+ Data engineering pipelines — Python, NumPy, Pandas, SQL, Power BI, Tableau
-```
-
-> **Currently at AiSPRY:** Leading AI-based road infrastructure monitoring across **7 international datasets** (USA · Canada · UK · Dubai · Japan · China), achieving **YOLOv11 mAP@50: 0.98 · F1: 0.96**. Simultaneously shipping a production RAG-based PDF chatbot with LangSmith observability, Groq Llama 3.3 70B, and a modular 4-layer architecture.
-
-> **Philosophy:** *The best AI systems are observable, maintainable, and grounded — from vector search to production monitoring.*
-
-<table align="right">
-<tr>
-<td>
-
-```
-┌──────────────────────────────────────────┐
-│  STATUS                                  │
-├──────────────────────────────────────────┤
-│ 🟢  Open to AI Engineering Roles         │
-│ 🎯  CV · RAG · LLMOps · Agentic AI      │
-│ 📍  Remote · Hybrid · Relocation OK      │
-│ 🏫  SUNY Potsdam + WorldQuant MS Fellow │
-└──────────────────────────────────────────┘
-```
-
-</td>
-</tr>
-</table>
-
-<br clear="right"/>
-
----
-
-## 🏗️ Production AI Systems
-
-### `01` — AI-Based Road Infrastructure Monitoring System
-
-> **`YOLOv8 · YOLOv11 · YOLOv8-RDD · OpenCV · Streamlit · Docker`**
-
-Production-grade computer vision pipeline for high-fidelity detection of road infrastructure anomalies — lane markings, zebra crossings, stop lines, directional arrows, potholes, and road cracks — evaluated across **7 international datasets**.
-
-#### 📊 Detection Model Performance
-
-| Model | Precision | Recall | F1 Score | mAP@50 | mAP@50-95 |
-|:------|:---------:|:------:|:--------:|:------:|:---------:|
-| **YOLOv11** | **0.95** | **0.96** | **0.96** | **0.98** | **0.81** |
-| YOLOv8 | 0.92 | 0.93 | 0.93 | 0.96 | 0.78 |
-| YOLOv8-RDD | 0.89 | 0.90 | 0.90 | 0.94 | 0.74 |
-
-**Engineering Highlights:**
-- 🌍 Evaluated across **7 geographically diverse datasets**: USA, Canada, UK, Dubai, Japan, China
-- 🏗️ Multi-stage pipeline — frame extraction → preprocessing → detection → bounding-box rendering
-- ⚡ Real-time inference interface with frame-level analytics and class-frequency aggregation
-- 🔄 Continuous feedback loops for model refinement (active learning pattern)
-- 📦 Fully containerized via Docker — deterministic, cross-platform builds
-- 🎨 High-throughput preprocessing with NumPy, Pandas, Pillow and color-space normalization
-- 📝 Research Paper: *AI-Based Road Marking and Road Damage Detection Using YOLOv8 and YOLOv11* — **2026**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/YOLOv11-FF00A0?style=flat-square" />
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ultralytics-111F29?style=flat-square" />
-  <img src="https://img.shields.io/badge/Roboflow-5C3EE8?style=flat-square" />
+<p align="center">
+<a href="https://github.com/VamshiKrishnaMacha/road-safety-ai"><img alt="EXPLORE SYSTEM" src="https://img.shields.io/badge/EXPLORE%20SYSTEM-0f766e?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO"><img alt="RESEARCH REPOSITORY" src="https://img.shields.io/badge/RESEARCH%20REPOSITORY-315ca8?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
----
-
-### `02` — RAG-Based PDF Chatbot with LLMOps Monitoring
-
-> **`LangChain · ChromaDB · Groq · HuggingFace BGE · LangSmith · Streamlit`**
-
-End-to-end retrieval-augmented generation system enabling context-aware, grounded Q&A over enterprise PDF documents. Built on a modular **4-layer architecture** — fully observable from ingestion to response.
-
-**System Architecture:**
-
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│  LAYER 1 · Document Ingestion                                           │
-│  PDF → PyPDFLoader → CharacterTextSplitter (chunk 2000 / overlap 400)  │
-├─────────────────────────────────────────────────────────────────────────┤
-│  LAYER 2 · Semantic Retrieval                                           │
-│  HuggingFace BGE Embeddings → ChromaDB Vector Store → Similarity Query │
-├─────────────────────────────────────────────────────────────────────────┤
-│  LAYER 3 · Response Generation                                          │
-│  Groq Llama 3.3 70B Versatile → Context-Anchored Answer Synthesis      │
-├─────────────────────────────────────────────────────────────────────────┤
-│  LAYER 4 · LLMOps Observability                                         │
-│  LangSmith Tracing → Latency Analysis → Prompt Inspection → Debugging  │
-└─────────────────────────────────────────────────────────────────────────┘
-```
-
-**Engineering Highlights:**
-- 🔍 Precision retrieval via BGE embeddings with ChromaDB vector search
-- 🧠 High-speed inference powered by Groq Llama 3.3 70B — latency-optimized
-- 📡 Full observability pipeline with LangSmith: trace every token, every retrieval, every latency
-- 🔧 Modular layered design — each stage independently testable and replaceable
-- ⚙️ Context-window optimization and prompt engineering for grounded responses only
-
-<p align="left">
-  <img src="https://img.shields.io/badge/RAG-FF00A0?style=flat-square" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-FFDE59?style=flat-square&logoColor=black" />
-  <img src="https://img.shields.io/badge/Groq-F05237?style=flat-square" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-</p>
-
----
-
-### `03` — Data Science & Analytics Engineering
-
-> **`Python · SQL · Power BI · Tableau · NumPy · Pandas · Scikit-learn`**
-
-End-to-end analytics and predictive modeling pipelines for business intelligence use cases.
-
-- Statistical analysis and hypothesis testing with NumPy and Pandas
-- SQL query design and optimization across large-scale relational datasets
-- Interactive executive dashboards in Power BI and Tableau
-- Published research: *Analyzing the Impact of Social Media on Consumer Behavior* — [IRJMETS, April 2024](https://www.irjmets.com/)
-- ML implementation: CNN architectures for image classification (DeepLearning.AI certified)
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-</p>
-
-<p align="left">
-  <a href="https://github.com/VamshiKrishnaMacha?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20All%20Repositories-00F0FF?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
-</p>
-
----
-
-## ⚡ AI Engineering Expertise
+### 03 / Retrieval-Augmented Generation & LLMOps
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### 🤖 Agentic AI & LLM Orchestration
-- **LangChain** — workflow design, agent orchestration, tool-use pipelines
-- **Groq Llama 3.3 70B** — high-speed inference integration
-- **Prompt Engineering** — context-window optimization, grounding strategies
-- **MCP (Model Context Protocol)** — architecture and server patterns
-- Multi-agent reasoning with structured tool-calling
-
-### 🔍 RAG & Semantic Search
-- Full RAG pipeline design — document ingestion → retrieval → generation
-- **ChromaDB** vector database with **HuggingFace BGE** embeddings
-- Chunking strategy optimization — size/overlap tuning for precision retrieval
-- Hybrid search and reranking for enterprise knowledge bases
-- Low-latency similarity queries at production scale
-
-</td>
-<td width="50%" valign="top">
-
-### 🎥 Computer Vision & Deep Learning
-- **YOLOv8 / YOLOv11** — custom training, fine-tuning, mAP@50-95 benchmarking
-- **YOLOv8-RDD** — road damage detection domain specialization
-- **OpenCV** — preprocessing pipelines and real-time inference workflows
-- **Ultralytics** ecosystem — training, validation, export, and deployment
-- **Roboflow** — dataset curation, annotation, augmentation pipelines
-
-### ⚙️ LLMOps & MLOps Infrastructure
-- **LangSmith** — end-to-end tracing, latency analysis, prompt inspection
-- **Docker** — containerized AI systems with deterministic, reproducible builds
-- GPU-accelerated inference optimization for deep learning workloads
-- Real-time production dashboards with **Streamlit**
-- Active learning feedback loops for continuous model refinement
-
-</td>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/screenshots/RAG_PDF_ChatBot.png" alt="Existing Gradio chatbot screenshot" width="100%"></a><p><b>Gradio interface</b><br>Existing project screenshot.</p></td>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/screenshots/Tracing.png" alt="Existing LangSmith tracing screenshot" width="100%"></a><p><b>LangSmith traces</b><br>Existing project screenshot.</p></td>
 </tr>
 </table>
 
----
-
-## 🏛️ System Architectures
-
-### Road Infrastructure Monitoring Pipeline
+The public notebook connects PDF parsing, text chunking, embeddings, vector storage and context-conditioned generation. Its inspected configuration uses **all-MiniLM-L6-v2**, chunk size **1,000**, overlap **200**, top-k **3**, and Groq Llama 3.3 70B with temperature zero. These are configuration values, not performance measurements.
 
 ```mermaid
-graph LR
-    A["🎥 Video / Image Input<br/>7 Datasets: USA · Canada · UK · Dubai · Japan · China"] --> B
-    B["🔧 Preprocessing<br/>OpenCV · NumPy · Pandas · Pillow<br/>Color-space normalization"] --> C
-    C["🧠 Detection Engine<br/>YOLOv11 mAP@50: 0.98<br/>YOLOv8 mAP@50: 0.96<br/>YOLOv8-RDD mAP@50: 0.94"] --> D
-    D["📊 Post-Processing<br/>Bounding Box Rendering<br/>Class-Frequency Aggregation"] --> E
-    E["🖥️ Streamlit Interface<br/>Real-Time Frame Analytics"] --> F
-    F["🔄 Active Feedback Loop<br/>Continuous Model Refinement"] --> C
-    B -.->|Containerized| G["🐳 Docker Deploy<br/>Cross-Platform · Reproducible"]
+flowchart LR
+  PDF["PDF pages"] --> C["Text chunks"]
+  C --> E["MiniLM embeddings"]
+  E --> V[("Chroma")]
+  Q["Question"] --> R["Top-3 retrieval"]
+  V --> R
+  R --> G["Groq Llama 3.3"]
+  G --> A["Answer + sources"]
+  R -.-> T["LangSmith"]
+  G -.-> T
 ```
 
-### RAG-Based PDF Chatbot Pipeline
+<a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img alt="RAG SOURCE & DOCUMENTATION" src="https://img.shields.io/badge/RAG%20SOURCE%20%26%20DOCUMENTATION-0f766e?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/blob/main/RAG_integration_with_llmops.ipynb"><img alt="NOTEBOOK" src="https://img.shields.io/badge/NOTEBOOK-334155?style=for-the-badge&logo=jupyter&logoColor=white"></a>
 
-```mermaid
-graph TB
-    subgraph L1["Layer 1 · Document Ingestion"]
-        A1["📄 PDF Input"] --> A2["PyPDFLoader"]
-        A2 --> A3["CharacterTextSplitter<br/>chunk 2000 / overlap 400"]
-    end
-    subgraph L2["Layer 2 · Semantic Retrieval"]
-        B1["HuggingFace BGE<br/>Embeddings"] --> B2["ChromaDB<br/>Vector Store"]
-        A3 --> B1
-        B2 --> B3["Similarity Query"]
-    end
-    subgraph L3["Layer 3 · Generation"]
-        C1["Groq Llama 3.3 70B"] --> C2["Grounded Response<br/>Context-Anchored"]
-        B3 --> C1
-    end
-    subgraph L4["Layer 4 · LLMOps"]
-        D1["LangSmith Tracing"] --> D2["Latency · Prompt<br/>Inspection"]
-        D2 --> D3["Debug & Optimize"]
-    end
-    C2 --> D1
-```
+### 04 / Distributed data and event-driven systems
 
----
-
-## 🛠️ Technical Stack
-
-<h4 align="center">AI / ML / Generative AI</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Agentic%20AI-00F0FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Generative%20AI-FF00A0?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-00F0FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLMs-FF00A0?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLMOps-00F0FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/MLOps-FF00A0?style=flat-square" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-00F0FF?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-FF00A0?style=flat-square" />
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square" />
-  <img src="https://img.shields.io/badge/YOLOv11-FF00A0?style=flat-square" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-00F0FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Vector%20Search-FF00A0?style=flat-square" />
-</p>
-
-<h4 align="center">Frameworks & Tools</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-FFDE59?style=flat-square&logoColor=black" />
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Groq-F05237?style=flat-square" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Roboflow-5C3EE8?style=flat-square" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ultralytics-111F29?style=flat-square" />
-  <img src="https://img.shields.io/badge/Pillow-00F0FF?style=flat-square" />
-</p>
-
-<h4 align="center">Programming & Analytics</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-</p>
-
-<h4 align="center">Cloud & Infrastructure</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GPU%20Accelerated-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP%20Protocol-00F0FF?style=flat-square" />
-</p>
-
----
-
-## 📖 Research & Publications
-
-| Title | Venue | Year | Status |
-|:------|:------|:----:|:------:|
-| **AI-Based Road Marking and Road Damage Detection System Using YOLOv8 and YOLOv11** — *Computer Vision · Intelligent Transportation* | Research Paper — RoadDeet | 2026 | 📝 Final |
-| **Analyzing the Impact of Social Media on Consumer Behavior** — *Business Analytics · Consumer Psychology* | [IRJMETS](https://www.irjmets.com/) — International Research Journal | 2024 | ✅ Published |
-
----
-
-## 📜 Certifications
-
-| Certification | Issuing Organization | Year |
-|:--------------|:--------------------:|:----:|
-| 🎖️ Oracle Generative AI Professional | Oracle University | 2025 |
-| 🎖️ Oracle AI Vector Search Professional | Oracle University | 2025 |
-| 🎖️ Oracle Data Science Professional | Oracle University | 2025 |
-| 🎖️ Convolutional Neural Networks | DeepLearning.AI | 2026 |
-| 🎖️ Gemini Certified University Student | Google | 2025 |
-| 🎖️ Career Essentials in Generative AI | Microsoft & LinkedIn | 2024 |
-
----
-
-## 🏆 Awards & Recognition
-
-<table align="center" width="95%">
-  <tr>
-    <td width="33%" align="center" valign="top">
-
-### 🏆 i-Hub Innovation Challenge
-**Grant Awardee**
-Secured **₹2,56,000** grant for an innovative startup proposal.
-*i-Hub Gujarat · 2021*
-
-  </td>
-  <td width="33%" align="center" valign="top">
-
-### 🌐 Global Finance Trainee
-**International Honoree**
-Selected as Global Finance Trainee — international recognition program.
-*Ureka Education Group · 2020*
-
-  </td>
-  <td width="33%" align="center" valign="top">
-
-### 🥇 Gold Medal
-**Class First**
-National-level science competition excellence.
-*Science Olympiad Foundation · 2012*
-
-  </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline"><img width="100%" alt="Spark data engineering" src="https://raw.githubusercontent.com/VamshiKrishnaMacha/genai-pyspark-pipeline/main/docs/engineering-blueprint.svg"></a><h4>PySpark Analytics Pipeline</h4><p>Synthetic commerce entities, columnar Parquet datasets, relational joins, aggregate metrics and window operations.</p><a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline"><img alt="SPARK PROJECT" src="https://img.shields.io/badge/SPARK%20PROJECT-a15b22?style=for-the-badge&logo=apachespark&logoColor=white"></a></td>
+<td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics"><img width="100%" alt="Streaming healthcare events" src="https://raw.githubusercontent.com/VamshiKrishnaMacha/hospital-patient-flow-analytics/main/docs/capability-map.svg"></a><h4>Hospital Patient Flow Simulator</h4><p>Synthetic healthcare event schema, anomaly injection and Kafka-compatible Azure Event Hubs transport. Producer prototype.</p><a href="https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics"><img alt="STREAMING PROJECT" src="https://img.shields.io/badge/STREAMING%20PROJECT-315ca8?style=for-the-badge&logo=apachekafka&logoColor=white"></a></td>
+</tr>
 </table>
 
----
+## Systems field guide
 
-## 🎓 Education
+<p align="center"><img src="assets/system-field-guide.svg" alt="Animated data flow across document intelligence, vision and Spark analytics" width="100%"></p>
 
-| Institution | Degree / Program | Period | Location |
-|:------------|:-----------------|:------:|:--------:|
-| 🎓 **State University of New York, Potsdam** | Diploma in Data Science & Artificial Intelligence | Apr 2026 – Oct 2026 | 🇺🇸 USA |
-| 🎓 **WorldQuant University** | MS – Financial Engineering *(Fellowship Program)* | Oct 2025 – Nov 2027 | 🇺🇸 USA |
-| 🎓 **Parul University** | MBA – Big Data & Business Analytics | Jul 2022 – May 2024 | 🇮🇳 India |
-| 🎓 **Parul University** | BBA – Business Administration (International Business) | Jul 2019 – Apr 2022 | 🇮🇳 India |
+<details>
+<summary><b>Open engineering design notes — interfaces, trade-offs and validation</b></summary>
 
----
+| System | Important trade-off | Validation approach |
+|---|---|---|
+| Retrieval-augmented generation | Chunk coverage versus retrieval noise and context length | Retrieval Recall@k, faithfulness and answer relevance; proposed, not measured here |
+| Object detection | Confidence threshold versus false positives and missed defects | Classwise AP, precision/recall and hardware-specific latency; review project experiment context |
+| Spark analytics | Partitioning and shuffle costs versus data layout and parallelism | Inspect physical plans, row counts and execution metrics; profiling remains future work |
+| Event ingestion | Throughput versus delivery guarantees and invalid-event handling | Schema contracts, idempotency, dead-letter routing and consumer validation; proposed |
+| Bayesian inference | Sampling cost versus posterior uncertainty and mixing | Acceptance rates, R-hat, trace diagnostics and effective sample size |
 
-## 🗺️ AI Engineering Roadmap
+</details>
 
-```
-MASTERED                              ADVANCING                        NEXT
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## Research laboratory
 
-[████████████] Python & Data Engineering    [████████░░] Multi-Agent Orchestration
-[████████████] Machine Learning             [██████░░░░] Advanced RAG Patterns
-[████████████] Deep Learning (CNN)          [██████░░░░] Agentic AI Systems
-[████████████] Computer Vision (YOLO)       [████████░░] LLMOps at Production Scale
-[████████████] RAG & Vector Databases       [░░░░░░░░░░] Fine-Tuning (LoRA / QLoRA)
-[████████████] MLOps & LLMOps              [░░░░░░░░░░] Real-Time Edge Deployment
-[████████████] GenAI & Prompt Engineering   [░░░░░░░░░░] TensorRT Optimization
-[████████░░░░] Oracle Cloud / OCI           [░░░░░░░░░░] Kubernetes for AI Workloads
-[████████░░░░] Business Analytics & BI      [░░░░░░░░░░] Multi-Modal LLMs
-```
+### MSc Financial Engineering · WorldQuant University
 
----
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/portfolio-2026/main/MSc-Financial-Engineering/financial-econometrics-volatility/assets/banner.svg" alt="Financial econometrics research collection" width="100%"></a></p>
+
+<p align="center"><img src="assets/quantitative-research.svg" alt="Analytical volatility shock persistence curves and calculated half-lives" width="100%"></p>
+
+**Financial Econometrics — MScFE 610, Module 5:** ARCH-LM diagnostics, Gaussian and Student-t GARCH, maximum likelihood estimation, Metropolis-Hastings posterior sampling, classical Gelman-Rubin diagnostics and recursive Kalman filtering. The charts use illustrative parameters, not observed market performance. The public project is an independent AI-assisted coursework adaptation with no university grading materials.
+
+<a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering"><img alt="MSC PROJECT COLLECTION" src="https://img.shields.io/badge/MSC%20PROJECT%20COLLECTION-315ca8?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering/financial-econometrics-volatility"><img alt="ECONOMETRICS CASE STUDY" src="https://img.shields.io/badge/ECONOMETRICS%20CASE%20STUDY-0f766e?style=for-the-badge&logo=github&logoColor=white"></a>
+
+### Research interests and writing
+
+| Work / topic | Context |
+|---|---|
+| Computational intelligence for transportation infrastructure assessment | Road marking and damage detection research; 2026 preprint described in professional portfolio. [Research context](https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO) |
+| Social media engagement, consumer psychology and purchasing decisions | Business analytics research; 2024 publication listed in professional portfolio. [Portfolio research section](https://vamshikrishnamacha.github.io/#research) |
+| Statistical learning & financial time series | Ongoing MSc Financial Engineering project collection. |
+
+Publication metadata is presented as listed in my portfolio; consult the original research records for exact bibliographic details.
+
+## Engineering toolkit
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=80&section=footer&animation=fadeIn" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
 </p>
 
-<p align="center">
-  <i>Building observable, maintainable, and grounded AI systems — from vector search to production monitoring.</i>
-  <br/>
-  <b>Vamshi Krishna Macha · AI Engineer · Hyderabad, India</b>
-</p>
+| Discipline | Technical vocabulary and tools |
+|---|---|
+| **ML & statistical learning** | Classification, regression, ensemble learning, cross-validation, hyperparameter optimization, feature extraction, loss functions, scikit-learn, NumPy, pandas |
+| **Computer vision** | YOLOv8/YOLOv11, convolutional neural networks, OpenCV, PyTorch, Keras, bounding-box regression, IoU, mAP, precision/recall |
+| **Generative AI** | RAG, dense semantic retrieval, MiniLM, ChromaDB, LangChain, Groq, LLM inference orchestration, Gradio, LangSmith |
+| **Engineering & data** | Python, SQL, Spark DataFrames, Parquet, window functions, Kafka, Azure Event Hubs, Docker, Streamlit, MLflow |
+| **Research computation** | SciPy, statsmodels, arch, Numba, MCMC, maximum likelihood, heteroskedasticity, state-space estimation |
+| **Further professional and academic interests** | Agentic AI evaluation, MCP, cloud architecture, distributed systems, model governance, business intelligence, Power BI and Tableau |
+
+The source-linked directory separates repository evidence from professional interests and proposed enhancements.
+
+## Experience and education
+
+| Experience | Focus |
+|---|---|
+| AI benchmark engineering & evaluation | Agentic benchmark design, verifier logic, evaluation workflows; professional portfolio context. |
+| AI research & engineering | Railway inspection and computer vision systems; professional portfolio context. |
+| Data science internships | Applied classification, regression, natural language processing and exploratory analytics; source notebooks linked below. |
+
+[View professional experience and detailed chronology](https://vamshikrishnamacha.github.io/#experience)
+
+| Education | Institution |
+|---|---|
+| MSc Financial Engineering — in progress | WorldQuant University |
+| Diploma in Data Science & Artificial Intelligence — listed in portfolio | State University of New York, Potsdam |
+| MBA — Business Analytics | Parul University |
+| BBA — Business Administration | Parul University |
+
+<details>
+<summary><b>Selected certifications and recognition</b></summary>
+
+| Credential / recognition | Organization |
+|---|---|
+| OCI Generative AI Professional | Oracle University |
+| OCI Data Science Professional | Oracle University |
+| OCI AI Vector Search Professional | Oracle University |
+| Convolutional Neural Networks | DeepLearning.AI |
+| Gemini Certified University Student | Google |
+| Career Essentials in Generative AI | Microsoft & LinkedIn |
+| Innovation challenge grant award | i-Hub Gujarat |
+| Global Finance Trainee | Ureka Education Group |
+| Science Olympiad recognition | Science Olympiad Foundation |
+
+Credentials and awards are carried forward from the existing profile; original credential records should be used for verification.
+
+</details>
+
+## Technical project index
+
+| Collection | Repository | Scope |
+|---|---|---|
+| AI & LLMOps | [RAG PDF chatbot](https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot) | Retrieval and tracing |
+| CV / systems | [Road Safety AI](https://github.com/VamshiKrishnaMacha/road-safety-ai) | Multi-model inspection |
+| CV / research | [Intelligent infrastructure assessment](https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO) | Detector comparison |
+| Data engineering | [PySpark analytics](https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline) | Batch data processing |
+| Streaming | [Hospital patient flow](https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics) | Synthetic event producer |
+| Quantitative finance | [MSc Financial Engineering](https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering) | Econometrics and research |
+| Recommendation | [Movie recommender](https://github.com/VamshiKrishnaMacha/Movie_Recommender_System) | Content-based ranking |
+| Classical ML | [Iris classification](https://github.com/VamshiKrishnaMacha/iris-flower-classification) | Model selection and cross-validation |
+| Statistical learning | [Digit recognition and regression](https://github.com/VamshiKrishnaMacha/Hand_Written_Digit_Prediction_Classification_Analysis) | MNIST, logistic regression and OLS |
+| Deep learning study | [CNN notebook](https://github.com/VamshiKrishnaMacha/Face-Image-Classification-with-CNNs) | Historical educational CNN experiment |
+| Analytics internship | [Cognifyz](https://github.com/VamshiKrishnaMacha/DSIntern_RestaurantAnalysis_CognifyzTech) | Restaurant predictive analytics |
+| Data science internship | [Oasis Infobyte](https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship) | Five applied notebook projects |
+| Web engineering | [Portfolio website source](https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io) | Responsive static web interface |
+| Open-source study | [Interactive tutorials fork](https://github.com/VamshiKrishnaMacha/interactive-tutorials) | Upstream Flask platform; original authors credited |
+
+<p align="center"><a href="docs/TECHNICAL-PROJECT-DIRECTORY.md"><img alt="FULL TECHNICAL DIRECTORY" src="https://img.shields.io/badge/FULL%20TECHNICAL%20DIRECTORY-0f766e?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://github.com/VamshiKrishnaMacha/?tab=overview"><img alt="GITHUB ACTIVITY" src="https://img.shields.io/badge/GITHUB%20ACTIVITY-334155?style=for-the-badge&logo=github&logoColor=white"></a></p>
+
+<details>
+<summary><b>Original engineering workstation animation</b></summary>
+<p align="center"><img src="e16d7480-116a-11ee-ae7f-9b70a12950e7.gif" alt="Existing AI engineering workstation animation" width="75%"></p>
+</details>
+
+---
+
+<p align="center"><b>Build systems that can be inspected. Measure results that can be reproduced.</b></p>
+<p align="center">Vamshi Krishna Macha · Hyderabad, India</p>
+<p align="center"><a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/"><img alt="CONNECT ON LINKEDIN" src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://vamshikrishnamacha.github.io"><img alt="VIEW PORTFOLIO" src="https://img.shields.io/badge/VIEW%20PORTFOLIO-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white"></a></p>
