@@ -48,3 +48,7 @@ These are proposed repository-level topics, not claims that the metadata has alr
 | vamshikrishnamacha.github.io | portfolio, frontend, javascript, responsive-design, github-pages |
 | interactive-tutorials | open-source, flask, markdown, programming-tutorials, docker |
 | VamshiKrishnaMacha | ai-engineering, data-engineering, machine-learning, financial-engineering, portfolio |
+
+## Portfolio publishing standard
+
+[Visual design system and cinematic case-study template](design-system/) · [Road Safety AI pilot storyboard](https://github.com/VamshiKrishnaMacha/road-safety-ai#experience-the-inspection-workflow).
