@@ -21,6 +21,23 @@
 
 ---
 
+## Engineering cinema — the visual project gallery
+
+**Understand the problem before exploring the code.** Each project story opens with a plain-language explanation, original subject-specific diagrams, source links and engineering limitations.
+
+<table width="100%">
+<tr><td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai#experience-the-inspection-workflow"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/road-safety-ai/main/docs/road-inspection-storyboard.svg" width="100%" alt="Road perception conceptual project storyboard"></a><p><b>Road perception</b><br>How candidate defects become reviewable.</p><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai#experience-the-inspection-workflow">Read the case study →</a></td><td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot#from-problem-to-solution"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/assets/cinematic-storyboard.svg" width="100%" alt="Document intelligence conceptual project storyboard"></a><p><b>Document intelligence</b><br>How PDF text becomes grounded context.</p><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot#from-problem-to-solution">Read the case study →</a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline#from-problem-to-solution"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/genai-pyspark-pipeline/main/assets/cinematic-storyboard.svg" width="100%" alt="Data engineering conceptual project storyboard"></a><p><b>Data engineering</b><br>How entities become analytical results.</p><a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline#from-problem-to-solution">Read the case study →</a></td><td width="50%" valign="top"><a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering/financial-econometrics-volatility"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/portfolio-2026/main/MSc-Financial-Engineering/financial-econometrics-volatility/assets/cinematic-storyboard.svg" width="100%" alt="Financial engineering conceptual project storyboard"></a><p><b>Financial engineering</b><br>How uncertainty becomes a research model.</p><a href="https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering/financial-econometrics-volatility">Read the case study →</a></td></tr>
+</table>
+
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/blob/main/case-studies/index.html"><img src="https://img.shields.io/badge/EXPLORE-INTERACTIVE%20GALLERY-0f766e?style=for-the-badge&logo=github" alt="Interactive gallery source"></a> <a href="https://github.com/VamshiKrishnaMacha/road-safety-ai/blob/main/docs/demos/road-inspection-concept.gif"><img src="https://img.shields.io/badge/WATCH-ROAD%20ANIMATION-315ca8?style=for-the-badge" alt="Road GIF"></a> <a href="https://github.com/VamshiKrishnaMacha/road-safety-ai/blob/main/assets/videos/hero.mp4"><img src="https://img.shields.io/badge/OPEN-PROJECT%20VIDEO-334155?style=for-the-badge" alt="Existing road project video"></a></p>
+
+The interactive gallery source contains 13 domain-filtered case studies. It is committed for GitHub Pages; the next live deployment is not independently verified. All storyboard illustrations are conceptual; actual screenshots and existing media are labeled separately.
+
+[Visual publishing standard](docs/design-system/) · [Complete technical directory](docs/TECHNICAL-PROJECT-DIRECTORY.md) · [Browse all repositories](https://github.com/VamshiKrishnaMacha?tab=repositories)
+
+---
+
 ## Engineering in practice
 
 I work at the intersection of applied machine learning, AI evaluation, computer vision, data infrastructure and quantitative analysis. My portfolio emphasizes **inspectable implementations, reproducible experiments, interpretable diagnostics and explicit engineering trade-offs** rather than isolated model demonstrations.
