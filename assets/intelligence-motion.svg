@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Vamshi Krishna Macha — intelligence engineered for the real world</title><desc id="desc">Conceptual animated architecture: agent orchestration, vision inspection, document retrieval, streaming data, workflow automation and quantitative research. Not a live system dashboard.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090d"/><stop offset=".6" stop-color="#141821"/><stop offset="1" stop-color="#08090d"/></linearGradient>
+<linearGradient id="headline" x2="1" y2=".5"><stop stop-color="#fff"/><stop offset=".48" stop-color="#b9dcff"/><stop offset="1" stop-color="#c9b6ff"/></linearGradient>
+<linearGradient id="panel" x2="0" y2="1"><stop stop-color="#222630"/><stop offset="1" stop-color="#101218"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#508aff" stop-opacity=".25"/><stop offset="1" stop-color="#508aff" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#98b3d3" opacity=".16"/></pattern>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.label{font-size:13px;letter-spacing:2px;fill:#91a2b8}.cardtitle{font-size:22px;font-weight:650;fill:#f5f7fb}.sub{font-size:14px;fill:#aab7c9}.fine{font-size:12px;fill:#99a9c1}</style>
+</defs>
+<rect width="1200" height="560" rx="30" fill="url(#bg)"/>
+<ellipse cx="585" cy="145" rx="570" ry="240" fill="url(#halo)"/><rect x="1" y="1" width="1198" height="558" rx="29" fill="none" stroke="#ffffff" stroke-opacity=".13"/>
+<text x="50" y="44" class="label">VAMSHI KRISHNA MACHA  /  ENGINEERING PORTFOLIO</text>
+<text x="50" y="106" font-size="48" font-weight="720" fill="url(#headline)">Intelligence, engineered.</text>
+<text x="50" y="158" font-size="43" font-weight="680" fill="#f5f7fb">Built for the real world.</text>
+<text x="51" y="192" fill="#aebacf" font-size="18">AI systems  ·  Automation  ·  Data platforms  ·  Applied research</text>
+<g transform="translate(50 222)">
+<rect width="354" height="146" rx="17" fill="url(#panel)" stroke="#323b4d"/><rect width="354" height="146" rx="17" fill="url(#dots)"/>
+<text x="17" y="27" class="label" fill="#9dc5ff">01 / AGENTIC AI</text><text x="17" y="55" class="cardtitle">Orchestrate.</text><text x="17" y="80" class="sub">Plan · tools · verify</text>
+<g transform="translate(218 31)" fill="none" stroke="#6489bf" stroke-width="1.6"><path d="M0 45H32L63 13H104M32 45L63 78H104"/><circle cx="0" cy="45" r="8" fill="#9bc6ff"/><circle cx="32" cy="45" r="7" fill="#283f60"/><rect x="66" y="2" width="39" height="23" rx="5" fill="#1e3959"/><rect x="66" y="67" width="39" height="23" rx="5" fill="#1e3959"/><circle r="4" fill="#fff" stroke="none"><animateMotion dur="2.6s" repeatCount="indefinite" path="M0 45H32L63 13H103"/></circle><circle r="3" fill="#83e6d5" stroke="none"><animateMotion dur="3.1s" repeatCount="indefinite" path="M0 45H32L63 78H103"/></circle></g>
+</g>
+<g transform="translate(423 222)">
+<rect width="354" height="146" rx="17" fill="url(#panel)" stroke="#323b4d"/>
+<text x="17" y="27" class="label">02 / COMPUTER VISION</text><text x="17" y="55" class="cardtitle">Perceive.</text><text x="17" y="80" class="sub">Detect · localize · review</text>
+<g transform="translate(220 29)"><rect width="117" height="92" rx="8" fill="#0a131c" stroke="#3a5368"/><path d="M17 91L47 12H69L102 91M58 14V90" fill="#202f3b" stroke="#7d92a0" stroke-dasharray="8 7"/><rect x="21" y="47" width="32" height="24" rx="2" stroke="#78e9cf" fill="none"/><rect x="69" y="28" width="24" height="19" rx="2" stroke="#8bbcff" fill="none"/><path d="M5 10H112" stroke="#9cf9e6" stroke-width="2" opacity=".9"><animateTransform attributeName="transform" type="translate" values="0 0;0 70;0 0" dur="3s" repeatCount="indefinite"/></path></g>
+</g>
+<g transform="translate(796 222)">
+<rect width="354" height="146" rx="17" fill="url(#panel)" stroke="#323b4d"/><text x="17" y="27" class="label">03 / GENERATIVE AI</text><text x="17" y="55" class="cardtitle">Retrieve.</text><text x="17" y="80" class="sub">Documents · context · answers</text>
+<g transform="translate(231 31)" stroke="#b6a1ff" stroke-width="1.6" fill="#21243b"><rect width="32" height="49" rx="5"/><path d="M8 12H24M8 20H24M8 28H20" stroke="#9ca8ce"/><path d="M33 24H50L67 12M50 24L67 40" fill="none"/><circle cx="77" cy="12" r="10"/><circle cx="77" cy="40" r="10"/><path d="M88 12L104 25L88 40" fill="none"/><circle r="3" fill="#f2ecff" stroke="none"><animateMotion dur="2.2s" repeatCount="indefinite" path="M33 24H50L77 12L104 25"/></circle><rect x="34" y="61" width="76" height="22" rx="6"/><path d="M43 72H98" stroke="#d6caff" stroke-dasharray="10 7"><animate attributeName="stroke-dashoffset" from="0" to="-34" dur="1.8s" repeatCount="indefinite"/></path></g></g>
+<g transform="translate(50 387)">
+<rect width="354" height="127" rx="17" fill="url(#panel)" stroke="#323b4d"/><text x="17" y="27" class="label">04 / DATA ENGINEERING</text><text x="17" y="55" class="cardtitle">Transform.</text><text x="17" y="80" class="sub">Ingest · process · analyze</text>
+<g transform="translate(222 35)" stroke="#81caff" fill="#172d40"><rect width="26" height="54" rx="4"/><rect x="46" width="26" height="54" rx="4"/><rect x="92" width="26" height="54" rx="4"/><path d="M26 27H46M72 27H92" stroke-width="2"/><circle r="4" fill="#a5ecff" stroke="none"><animateMotion path="M12 27H106" dur="2.5s" repeatCount="indefinite"/></circle></g>
+</g>
+<g transform="translate(423 387)">
+<rect width="354" height="127" rx="17" fill="url(#panel)" stroke="#323b4d"/><text x="17" y="27" class="label">05 / WORKFLOW AUTOMATION</text><text x="17" y="55" class="cardtitle">Automate.</text><text x="17" y="80" class="sub">Ingest · approve · act</text>
+<g transform="translate(226 30)" fill="none" stroke="#83e3d4" stroke-width="1.5"><rect x="0" y="12" width="30" height="23" rx="5" fill="#16352f"/><path d="M3 16L15 25L27 16M30 24H45"/><path d="M58 9L73 24L58 39L43 24Z" fill="#213c35"/><path d="M73 24H88"/><rect x="88" y="12" width="26" height="23" rx="5" fill="#16352f"/><path d="M95 24L100 29L108 19"/><circle r="3.5" fill="#e2fff8" stroke="none"><animateMotion dur="2.5s" repeatCount="indefinite" path="M15 24H102"/></circle><path d="M58 39V61H102V35" stroke-dasharray="4 4"/></g>
+</g>
+<g transform="translate(796 387)">
+<rect width="354" height="127" rx="17" fill="url(#panel)" stroke="#323b4d"/><text x="17" y="27" class="label">06 / QUANTITATIVE RESEARCH</text><text x="17" y="55" class="cardtitle">Model uncertainty.</text><text x="17" y="80" class="sub">Estimate · simulate · validate</text>
+<g transform="translate(234 33)" fill="none"><path d="M0 67H101M0 0V67" stroke="#586b85"/><path d="M0 42L13 37L23 48L34 10L46 31L58 13L70 40L82 25L101 35" stroke="#c5adff" stroke-width="2.2"/><circle r="4" fill="#fff"><animateMotion dur="4s" repeatCount="indefinite" path="M0 42L13 37L23 48L34 10L46 31L58 13L70 40L82 25L101 35"/></circle></g>
+</g>
+<text x="50" y="542" class="fine">CONCEPTUAL SYSTEM ANIMATIONS  /  SOURCE-LINKED PROJECTS BELOW  /  NO LIVE METRICS</text>
+</svg>
