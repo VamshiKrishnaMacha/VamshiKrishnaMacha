@@ -49,6 +49,22 @@
 
 ---
 
+## Project collections
+
+<p align="center"><img src="assets/project-collections.svg" alt="Four engineering and research project domains" width="100%"></p>
+
+| Domain | Explore repositories |
+|---|---|
+| AI & LLMOps | [![RAG PDF Chatbot](https://img.shields.io/badge/RAG%20PDF%20Chatbot-0f766e?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot) |
+| Computer vision | [![Road Safety AI](https://img.shields.io/badge/Road%20Safety%20AI-7c3aed?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/road-safety-ai) [![Road Infrastructure YOLO](https://img.shields.io/badge/Road%20Infrastructure%20YOLO-7c3aed?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO) [![CNN Notebook](https://img.shields.io/badge/CNN%20Notebook-7c3aed?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/Face-Image-Classification-with-CNNs) |
+| Data engineering | [![PySpark Pipeline](https://img.shields.io/badge/PySpark%20Pipeline-b45309?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline) [![Patient Flow Simulator](https://img.shields.io/badge/Patient%20Flow%20Simulator-b45309?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics) |
+| Financial engineering | [![MSc Research Portfolio](https://img.shields.io/badge/MSc%20Research%20Portfolio-2563eb?style=for-the-badge)](https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering) |
+| Applied data science | [Iris classification](https://github.com/VamshiKrishnaMacha/iris-flower-classification) · [Movie recommender](https://github.com/VamshiKrishnaMacha/Movie_Recommender_System) · [Oasis internship](https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship) · [YBI internship](https://github.com/VamshiKrishnaMacha/Hand_Written_Digit_Prediction_Classification_Analysis) · [Cognifyz internship](https://github.com/VamshiKrishnaMacha/DSIntern_RestaurantAnalysis_CognifyzTech) |
+
+[![Visit portfolio site](https://img.shields.io/badge/VISIT-LIVE%20PORTFOLIO-0f766e?style=for-the-badge)](https://vamshikrishnamacha.github.io) [![All repositories](https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-334155?style=for-the-badge)](https://github.com/VamshiKrishnaMacha?tab=repositories)
+
+---
+
 ## `whoami`
 
 ```diff
