@@ -49,6 +49,34 @@
 
 ---
 
+## Engineering project atlas
+
+<p align="center"><img src="assets/technical-project-atlas.svg" alt="Six engineering project domains and implementation evidence" width="100%"></p>
+
+<p align="center"><a href="docs/TECHNICAL-PROJECT-DIRECTORY.md"><img src="https://img.shields.io/badge/TECHNICAL%20PROJECT-DIRECTORY-0f766e?style=for-the-badge" alt="Technical project directory"></a> <a href="https://vamshikrishnamacha.github.io"><img src="https://img.shields.io/badge/LIVE-PORTFOLIO-2563eb?style=for-the-badge" alt="Live portfolio"></a></p>
+
+| Engineering discipline | Source-linked portfolio |
+|---|---|
+| **AI SYSTEMS** — Vector retrieval · LangSmith | [![Retrieval-augmented generation](https://img.shields.io/badge/Retrieval-augmented%20generation-2dd4bf?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot) |
+| **COMPUTER VISION** — YOLO · OpenCV · Streamlit | [![Object detection & localization](https://img.shields.io/badge/Object%20detection%20%26%20localization-a78bfa?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/road-safety-ai) |
+| **DATA ENGINEERING** — Spark DataFrames · Parquet | [![Distributed analytics](https://img.shields.io/badge/Distributed%20analytics-fb923c?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline) |
+| **STREAMING SYSTEMS** — Kafka · Azure Event Hubs | [![Synthetic healthcare events](https://img.shields.io/badge/Synthetic%20healthcare%20events-38bdf8?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics) |
+| **QUANTITATIVE FINANCE** — GARCH · MCMC · Kalman | [![Financial econometrics](https://img.shields.io/badge/Financial%20econometrics-60a5fa?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/portfolio-2026/tree/main/MSc-Financial-Engineering) |
+| **APPLIED MACHINE LEARNING** — Cross-validation · Top-k ranking | [![Classification & recommendation](https://img.shields.io/badge/Classification%20%26%20recommendation-4ade80?style=for-the-badge&logo=github)](https://github.com/VamshiKrishnaMacha/iris-flower-classification) |
+
+### Technical evidence for engineering roles
+
+| Role alignment | Demonstrated project methods |
+|---|---|
+| AI / ML engineering | Retrieval-augmented generation, semantic vector search, model inference, computer vision, classification, model selection, cross-validation |
+| LLMOps / MLOps | LangSmith tracing, retrieval orchestration, checkpoint-based inference, MLflow tracking configuration, Docker containerization |
+| Data engineering | PySpark DataFrame transformations, Parquet storage, joins, window operations, synthetic data, Kafka-compatible event producer |
+| Quantitative research | Financial time-series econometrics, volatility modelling, Bayesian MCMC, Kalman recursion, posterior uncertainty |
+
+**[Browse the full technical project directory →](docs/TECHNICAL-PROJECT-DIRECTORY.md)** for implementation details, project limitations, interview discussion prompts and suggested repository topics. Historical performance claims are not newly validated by this documentation update.
+
+---
+
 ## Project collections
 
 <p align="center"><img src="assets/project-collections.svg" alt="Four engineering and research project domains" width="100%"></p>
