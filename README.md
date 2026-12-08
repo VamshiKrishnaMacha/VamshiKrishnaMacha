@@ -1,5 +1,5 @@
 <!-- Cinematic client and investor portfolio | Motion assets are original concept simulations, not field recordings. -->
-<p align="center"><img src="assets/developer-event.webp" width="74%" alt="Vamshi Krishna Macha at the Google for Developers podium"></p>
+<p align="center"><a href="assets/speaking-full-resolution.jpg"><img src="assets/speaking-full-resolution.jpg" width="480" alt="Vamshi Krishna Macha at the Google for Developers podium, DevFest Hyderabad 2026"></a></p>
 <p align="center"><sub>Google for Developers · DevFest Hyderabad 2026 · Developer community event</sub></p>
 <h1 align="center">Vamshi Krishna Macha</h1>
 <h3 align="center">AI Systems Engineer · Computer Vision · Agentic AI · Data Engineering</h3>
