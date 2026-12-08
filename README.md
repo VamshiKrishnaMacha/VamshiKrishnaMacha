@@ -1,24 +1,39 @@
-<!-- Apple-inspired profile: all illustrations are conceptual unless labeled otherwise. -->
-<p align="center"><img src="assets/intelligence-motion.svg" width="100%" alt="Vamshi Krishna Macha — Intelligence, engineered. Animated conceptual AI, vision, RAG, data, automation and research systems."></p>
+<!-- Cinematic project-first GitHub profile. Real screenshot and original event photograph; conceptual art is labeled. -->
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="assets/film-premiere.svg" width="100%" alt="Intelligence. Made useful. Cinematic introduction featuring an actual document intelligence screenshot in an illustrative laptop."></a></p>
 
 <h1 align="center">Vamshi Krishna Macha</h1>
-<p align="center"><strong>AI &amp; Machine Learning Engineer · Agentic AI · Data Systems · Applied Research</strong></p>
-<p align="center">I turn complex business problems into inspectable, testable intelligent systems.</p>
-
+<h3 align="center">AI Engineer · Agentic Systems · Machine Learning · Data Engineering</h3>
+<p align="center">I translate complex business problems into intelligent, inspectable systems — from AI agents and automation to computer vision and data infrastructure.</p>
 <p align="center">
-<a href="mailto:vamshikrishnamacha1358@gmail.com?subject=Project%20inquiry"><img alt="Discuss a project" src="https://img.shields.io/badge/DISCUSS%20A%20PROJECT-0969da?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="mailto:vamshikrishnamacha1358@gmail.com?subject=AI%20engineering%20project%20inquiry"><img alt="Discuss a project" src="https://img.shields.io/badge/DISCUSS%20A%20PROJECT-0969da?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://vamshikrishnamacha.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-202124?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/"><img alt="LinkedIn" src="https://img.shields.io/badge/CONNECT-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
+<p align="center"><a href="#engineering-in-motion">Watch the work</a> · <a href="#selected-work">Project gallery</a> · <a href="#how-i-can-help">Work with me</a> · <a href="#engineering-practice">Capabilities</a> · <a href="PROFILE-DETAILS.md">Full portfolio</a></p>
 
-<p align="center"><a href="#selected-work">Selected work</a> · <a href="#how-i-can-help">Work with me</a> · <a href="#engineering-practice">Engineering practice</a> · <a href="#research--background">Research</a> · <a href="PROFILE-DETAILS.md">Full portfolio</a></p>
+## Engineering in motion
 
-<table width="100%">
-<tr>
-<td width="40%" valign="middle"><img src="assets/developer-event.webp" width="100%" alt="Vamshi Krishna Macha at a developer event podium"></td>
-<td width="60%" valign="middle"><h3>Technology with a business purpose.</h3><p>My work combines AI engineering, evaluation, computer vision and data infrastructure with a foundation in business analytics and ongoing graduate study in financial engineering.</p><p>I focus on practical prototypes, transparent technical decisions, reproducible experiments and clear communication with stakeholders.</p><a href="https://vamshikrishnamacha.github.io/#experience">Professional background →</a></td>
-</tr>
-</table>
+<h3 align="center">01 / See the world through machine vision.</h3>
+<p align="center">Road infrastructure inspection, task-specific YOLO detection and reviewable outputs.</p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/road-safety-ai/main/docs/demos/road-inspection-concept.gif" width="100%" alt="Looping conceptual road inspection demonstration"></a></p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/road-safety-ai/blob/main/assets/videos/hero.mp4"><b>▶ Open the project video</b></a> · <a href="https://github.com/VamshiKrishnaMacha/road-safety-ai">Inspect the code &amp; architecture →</a></p>
+<p align="center"><sub>Concept animation; the linked MP4 is an existing project media file.</sub></p>
+
+<h3 align="center">02 / Make knowledge accessible.</h3>
+<p align="center">Retrieval-augmented generation with observable LLM execution.</p>
+<table width="100%"><tr><td width="50%"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/screenshots/RAG_PDF_ChatBot.png" width="100%" alt="Existing Gradio chatbot screenshot"></a><b>Document intelligence interface</b></td><td width="50%"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot/main/screenshots/Tracing.png" width="100%" alt="Existing LangSmith trace screenshot"></a><b>LLM execution tracing</b></td></tr></table>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot">Explore the RAG implementation →</a> · Existing repository screenshots</p>
+
+<h3 align="center">03 / Automate with control.</h3>
+<p align="center">A client-facing workflow automation prototype, built around review, approval and auditability.</p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation/main/docs/dashboard.svg" width="100%" alt="Illustrative ApplyFlow product dashboard with synthetic demo records"></a></p>
+<p align="center"><a href="https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation">Explore ApplyFlow →</a> · Illustrative product dashboard; not a customer screenshot.</p>
+
+<h3 align="center">The person behind the systems.</h3>
+<p align="center"><img src="assets/developer-event.webp" width="75%" alt="Vamshi Krishna Macha at a developer event podium"></p>
+<p align="center"><b>Technology with a business purpose.</b></p>
+<p align="center">My background in business analytics and ongoing MSc Financial Engineering complements my work in AI evaluation, machine learning, computer vision and data systems.</p>
+<p align="center"><a href="https://vamshikrishnamacha.github.io/#experience">Professional background →</a></p>
 
 ## Selected work
 
@@ -41,7 +56,7 @@
 
 <p align="center"><a href="https://github.com/VamshiKrishnaMacha/hospital-patient-flow-analytics">Healthcare event streaming prototype →</a> · <a href="https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO">Vision research comparison →</a> · <a href="PROFILE-DETAILS.md">All project case studies →</a></p>
 
-The animated header and architectural illustrations are conceptual, not live executions. Existing screenshots are labeled separately. Project scopes, assumptions and limitations are documented in the respective repositories.
+The animated lighting, device composition and architectural illustrations are conceptual, not live executions. Existing screenshots are labeled separately. Project scopes, assumptions and limitations are documented in the respective repositories.
 
 ## How I can help
 
